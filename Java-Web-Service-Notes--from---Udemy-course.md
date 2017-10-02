@@ -8,8 +8,14 @@
 * extensibility -- our clients can extend our applications through web services.
 * mashups -- we can develop mashup applications which can be consumers of more than one web service.
 ---- 
-### two types of web services
+### Two types of web services
 * SOAP web-service -- use XML based SOAP messages on HTTP post method.
 * REST web-service -- use multiple data formats; use all the methods of HTTP protocol
+----
+### Java standards for web services
+* JAX-WS -- Java API for XML-based web-services
+* JAX-RS -- Java API for implementing RESTful web-services
+----
+
 
 
